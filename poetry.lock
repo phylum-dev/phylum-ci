@@ -837,14 +837,14 @@ reference = "phylum"
 
 [[package]]
 name = "distlib"
-version = "0.4.4"
+version = "0.4.5"
 description = "Distribution utilities"
 optional = false
 python-versions = "*"
 groups = ["ci", "dev", "qa", "test"]
 files = [
-    {file = "distlib-0.4.4-py2.py3-none-any.whl", hash = "sha256:cf09d55b1e85a89576b036aeb71550bfd68320f3f21761ca329eadadad918638"},
-    {file = "distlib-0.4.4.tar.gz", hash = "sha256:ca4175b4ac7f71223cc30ed7248c45d2b38c2439d8ee6e498ab67ed63cf3508d"},
+    {file = "distlib-0.4.5-py2.py3-none-any.whl", hash = "sha256:5ecb9de421959c555a9c322614685c4584c5875030047663ae54042ffca80a61"},
+    {file = "distlib-0.4.5.tar.gz", hash = "sha256:0e40821787eb8831fad1a5a240bc1492f4b206dac47b2f6307576109a6539020"},
 ]
 
 [package.source]
@@ -1168,14 +1168,14 @@ reference = "phylum"
 
 [[package]]
 name = "idna"
-version = "3.21"
+version = "3.22"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "ci"]
 files = [
-    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
-    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
+    {file = "idna-3.22-py3-none-any.whl", hash = "sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"},
+    {file = "idna-3.22.tar.gz", hash = "sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"},
 ]
 
 [package.extras]
@@ -1624,13 +1624,13 @@ reference = "phylum"
 
 [[package]]
 name = "nuitka"
-version = "4.4.1"
+version = "4.4.3"
 description = "Python compiler with full language support and CPython compatibility"
 optional = false
 python-versions = "*"
 groups = ["compile"]
 files = [
-    {file = "nuitka-4.4.1.tar.gz", hash = "sha256:217fe3dcf4c9a7a946286c48a3e539517674298af8d42975b47576b3adedbf17"},
+    {file = "nuitka-4.4.3.tar.gz", hash = "sha256:e6fbbd2890b697befcc974d8afbd699d0e5d25c1960cd8a7461a0297fdaa6950"},
 ]
 
 [package.extras]
@@ -2062,14 +2062,14 @@ reference = "phylum"
 
 [[package]]
 name = "python-discovery"
-version = "1.9.10"
+version = "1.9.12"
 description = "Python interpreter discovery"
 optional = false
 python-versions = ">=3.9"
 groups = ["ci", "dev", "qa", "test"]
 files = [
-    {file = "python_discovery-1.9.10-py3-none-any.whl", hash = "sha256:c58a4bdba347a890db32a2d715025aa7445436dddd117614f1199de00a3d04b9"},
-    {file = "python_discovery-1.9.10.tar.gz", hash = "sha256:048422aae4cada8777488c9925f653e6831130016fa0809d6e07fa2c87df5dd1"},
+    {file = "python_discovery-1.9.12-py3-none-any.whl", hash = "sha256:097f976582fd19a46aa223d91a36f8b1778f5739724623d7df18bd4165cecd2b"},
+    {file = "python_discovery-1.9.12.tar.gz", hash = "sha256:93619c779007782b254b76b3c1015707534eea8fc06e0a4a2ca9140c80671b4e"},
 ]
 
 [package.dependencies]
@@ -2998,14 +2998,14 @@ reference = "phylum"
 
 [[package]]
 name = "virtualenv"
-version = "21.16.0"
+version = "21.17.5"
 description = "Virtual Python Environment builder"
 optional = false
 python-versions = ">=3.10"
 groups = ["ci", "dev", "qa", "test"]
 files = [
-    {file = "virtualenv-21.16.0-py3-none-any.whl", hash = "sha256:99bff8fa0105f9a18ce53d2e5e64c9c5a9014c085df3789634f794e347677623"},
-    {file = "virtualenv-21.16.0.tar.gz", hash = "sha256:7a8d8b57159e6db1079a22a0e18fde320ff542a007dabe14737eb9e3d3d232fc"},
+    {file = "virtualenv-21.17.5-py3-none-any.whl", hash = "sha256:29b636fa839139eaf473a5cbb6ef4459af1ed8bb9b4b0be5dcc337f42a3073a6"},
+    {file = "virtualenv-21.17.5.tar.gz", hash = "sha256:b72bad7321b6ef64c933d54c6249b6f1b33b5e69739a70426046f01dcc102622"},
 ]
 
 [package.dependencies]
